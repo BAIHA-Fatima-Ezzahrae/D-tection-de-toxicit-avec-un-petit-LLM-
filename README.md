@@ -149,3 +149,4 @@ Les fichiers de données dans `data/` (`train.csv`, `val.csv`, `test.csv`) ainsi
 - **Membre 3** : Charger `Qwen/Qwen1.5-0.5B`, extraire les embeddings de dernière couche cachée (ou mean pooling), entraîner une tête MLP à 2 couches, puis tester une tête à 1 couche (ablation).
 - **Membre 4** : Configurer `BitsAndBytesConfig` (4-bit), appliquer PEFT `LoraConfig` sur `Qwen/Qwen1.5-0.5B`, entraîner et sauvegarder les adaptateurs LoRA.
 - **Membre 5** : Récupérer `results/metrics/*.json`, compiler le tableau comparatif final et mener l'analyse des faux positifs / faux négatifs.
+
