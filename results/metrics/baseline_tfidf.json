@@ -1,0 +1,32 @@
+{
+    "model_name": "TF-IDF + Logistic Regression (Baseline)",
+    "best_hyperparameters": {
+        "C": 10.0,
+        "class_weight": "balanced",
+        "ngram_range": [
+            1,
+            2
+        ],
+        "max_features": 25000,
+        "sublinear_tf": true
+    },
+    "test_metrics": {
+        "accuracy": 0.9196,
+        "precision": 0.4962,
+        "recall": 0.3667,
+        "f1_score": 0.4217,
+        "f1_macro": 0.6892,
+        "f1_weighted": 0.914,
+        "confusion_matrix": [
+            [
+                2003,
+                67
+            ],
+            [
+                114,
+                66
+            ]
+        ],
+        "roc_auc": 0.8111
+    }
+}
