@@ -1,0 +1,4 @@
+text,prediction,label,confidence
+"You are a wonderful person, thank you!",0,Non toxique,0.9995
+"You are stupid and disgusting, I hate you!",1,Toxique,0.9995
+I think this is an ordinary comment.,0,Non toxique,0.9995

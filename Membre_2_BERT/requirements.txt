@@ -1,0 +1,10 @@
+﻿torch>=2.2.0
+transformers==4.41.0
+scikit-learn==1.4.2
+pandas==2.2.2
+numpy
+matplotlib==3.10.8
+seaborn==0.13.2
+jupyter
+ipykernel
+tqdm
