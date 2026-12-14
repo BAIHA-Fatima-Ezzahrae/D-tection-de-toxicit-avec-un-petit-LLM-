@@ -1,0 +1,58 @@
+[
+  {
+    "modèle":"TF-IDF + LogReg (baseline)",
+    "seuil":0.5,
+    "F1":0.4217,
+    "IC95 bas":0.3494,
+    "IC95 haut":0.489,
+    "précision":0.4962,
+    "rappel":0.3667,
+    "accuracy":0.9196,
+    "F1 macro":0.6892,
+    "prédictions individuelles":"oui",
+    "ROC-AUC":0.8111,
+    "PR-AUC":0.4305
+  },
+  {
+    "modèle":"BERT fine-tuné",
+    "seuil":0.5,
+    "F1":0.6104,
+    "IC95 bas":0.5485,
+    "IC95 haut":0.6667,
+    "précision":0.5989,
+    "rappel":0.6222,
+    "accuracy":0.9364,
+    "F1 macro":0.7879,
+    "prédictions individuelles":"non (matrice de confusion)",
+    "ROC-AUC":0.926,
+    "PR-AUC":null
+  },
+  {
+    "modèle":"Qwen gelé + MLP 2 couches",
+    "seuil":0.67,
+    "F1":0.4286,
+    "IC95 bas":0.3726,
+    "IC95 haut":0.4821,
+    "précision":0.3387,
+    "rappel":0.5833,
+    "accuracy":0.8756,
+    "F1 macro":0.6794,
+    "prédictions individuelles":"oui",
+    "ROC-AUC":0.85,
+    "PR-AUC":0.3722
+  },
+  {
+    "modèle":"Qwen QLoRA (4-bit)",
+    "seuil":0.06,
+    "F1":0.5962,
+    "IC95 bas":0.5399,
+    "IC95 haut":0.6498,
+    "précision":0.5163,
+    "rappel":0.7056,
+    "accuracy":0.9236,
+    "F1 macro":0.777,
+    "prédictions individuelles":"oui",
+    "ROC-AUC":0.9234,
+    "PR-AUC":0.6461
+  }
+]

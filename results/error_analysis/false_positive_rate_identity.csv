@@ -1,0 +1,3 @@
+groupe,n,FPR_tfidf,FPR_frozen,FPR_qlora
+autres non toxiques,1907,0.027,0.084,0.05
+identity_attack >= 0.1,163,0.098,0.276,0.147

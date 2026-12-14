@@ -1,0 +1,6 @@
+type_dominant,n,rappel_tfidf,rappel_frozen,rappel_qlora
+identity_attack,15,0.267,0.4,0.333
+insult,145,0.4,0.607,0.759
+obscene,10,0.3,0.5,0.6
+sexual_explicit,7,0.143,0.571,0.429
+threat,3,0.0,0.667,1.0

@@ -1,0 +1,6 @@
+comparaison,ΔF1,IC95 bas,IC95 haut,significatif (IC exclut 0),apparié,McNemar p,corrigés par A / par B
+Qwen QLoRA (4-bit)  −  TF-IDF + LogReg (baseline),0.1745,0.0993,0.2454,oui,oui,0.5819,110 / 101
+Qwen QLoRA (4-bit)  −  BERT fine-tuné,-0.0141,-0.0967,0.0668,non,non,,n/a
+Qwen QLoRA (4-bit)  −  Qwen gelé + MLP 2 couches,0.1677,0.1092,0.2227,oui,oui,0.0,180 / 72
+BERT fine-tuné  −  TF-IDF + LogReg (baseline),0.1886,0.1007,0.2803,oui,non,,n/a
+Qwen gelé + MLP 2 couches  −  TF-IDF + LogReg (baseline),0.0068,-0.0607,0.0741,non,oui,0.0,86 / 185
